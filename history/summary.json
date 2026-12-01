@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/itlab.ee.ncku.edu.tw.ico",
     "slug": "it-lab-website",
     "status": "down",
-    "uptime": "85.04%",
-    "uptimeDay": "37.08%",
-    "uptimeWeek": "29.83%",
-    "uptimeMonth": "8.67%",
-    "uptimeYear": "58.85%",
-    "time": 2505,
-    "timeDay": 1734,
-    "timeWeek": 2268,
+    "uptime": "84.92%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "25.04%",
+    "uptimeMonth": "11.96%",
+    "uptimeYear": "58.48%",
+    "time": 2496,
+    "timeDay": 0,
+    "timeWeek": 2315,
     "timeMonth": 2220,
-    "timeYear": 2539,
+    "timeYear": 2529,
     "dailyMinutesDown": {
       "2025-12-31": 222,
       "2025-12-30": 1440,
@@ -183,7 +183,8 @@
       "2026-11-26": 1180,
       "2026-11-28": 953,
       "2026-11-29": 719,
-      "2026-11-30": 394
+      "2026-12-01": 882,
+      "2026-11-30": 1435
     }
   },
   {
@@ -192,16 +193,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/lg.itlab.cc.ico",
     "slug": "network-looking-glass",
     "status": "up",
-    "uptime": "69.97%",
+    "uptime": "70.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "57.01%",
-    "time": 367,
-    "timeDay": 557,
-    "timeWeek": 598,
-    "timeMonth": 632,
-    "timeYear": 452,
+    "uptimeYear": "57.37%",
+    "time": 368,
+    "timeDay": 522,
+    "timeWeek": 600,
+    "timeMonth": 635,
+    "timeYear": 453,
     "dailyMinutesDown": {
       "2026-05-06": 235,
       "2026-05-05": 1440,
@@ -359,7 +360,6 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
       "2026-07-11": 58
     }
   }
