@@ -4,13 +4,13 @@
     "url": "https://itlab.ee.ncku.edu.tw/",
     "icon": "https://icons.duckduckgo.com/ip3/itlab.ee.ncku.edu.tw.ico",
     "slug": "it-lab-website",
-    "status": "up",
+    "status": "down",
     "uptime": "83.66%",
-    "uptimeDay": "1.38%",
-    "uptimeWeek": "5.92%",
-    "uptimeMonth": "15.45%",
+    "uptimeDay": "9.52%",
+    "uptimeWeek": "7.28%",
+    "uptimeMonth": "15.76%",
     "uptimeYear": "54.11%",
-    "time": 2515,
+    "time": 2520,
     "timeDay": 2880,
     "timeWeek": 2172,
     "timeMonth": 2257,
@@ -201,7 +201,8 @@
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-17": 1245,
-      "2026-12-18": 1419
+      "2026-12-18": 1419,
+      "2026-12-19": 0
     }
   },
   {
@@ -214,10 +215,10 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.13%",
-    "time": 381,
-    "timeDay": 573,
-    "timeWeek": 528,
+    "uptimeYear": "62.16%",
+    "time": 382,
+    "timeDay": 565,
+    "timeWeek": 532,
     "timeMonth": 556,
     "timeYear": 473,
     "dailyMinutesDown": {
@@ -359,7 +360,6 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
       "2026-07-11": 58
     }
   }
